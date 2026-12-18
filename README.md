@@ -2,7 +2,7 @@
 
 **DevSecOps & AI Security Lead** · Application Security · Web Protocol Research
 
-[Website](https://aminnasiri.com) · [LinkedIn](https://www.linkedin.com/in/amin-nasiri54) · [X](https://x.com/0xnxenon) · nasiri.aminm@gmail.com
+[Website](https://aminnasiri.com) · [LinkedIn](https://www.linkedin.com/in/amin-nasiri54) · [X](https://x.com/0xAminNasiri) · nasiri.aminm@gmail.com
 
 ---
 
